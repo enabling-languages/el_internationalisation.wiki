@@ -1,4 +1,4 @@
-* Locale specific date and datetime patterns:
-  * [[icu datetime patterns]] for Amharic
-  * [[icu date patterns]] for Amharic
+* Locale specific *date* and *datetime* patterns:
+  * [[icu datetime patterns]]
+  * [[icu date patterns]]
   * [[glibc patterns]]
