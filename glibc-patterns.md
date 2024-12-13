@@ -1,5 +1,6 @@
 # Glibc patterns for Amharic
 
+Refer to [glibc am_ET localedata](https://sourceware.org/git/?p=glibc.git;a=blob;f=localedata/locales/am_ET;h=4dfa01257092082194cc16ea266c0509aae2b82d;hb=HEAD#l999)
 
 | format   | pattern    | example  |
 | -------- | ---------- | ---------------- |
