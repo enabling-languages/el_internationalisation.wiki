@@ -1,3 +1,4 @@
+## icu datetime patterns for Amharic
 
 | locale | date_style | time_style | pattern |
 | --- | --- | --- | --- |
